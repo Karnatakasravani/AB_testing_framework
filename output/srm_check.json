@@ -1,0 +1,9 @@
+{
+    "control_count": 44700,
+    "treatment_count": 45489,
+    "total_count": 90189,
+    "expected_ratio": 0.5,
+    "chi2_statistic": 6.9024049496058275,
+    "p_value": 0.008607987810836262,
+    "is_srm_detected": true
+}

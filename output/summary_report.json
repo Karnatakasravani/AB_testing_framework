@@ -1,0 +1,19 @@
+{
+    "experiment_summary": {
+        "categorical_metric": {
+            "metric_name": "converted",
+            "is_significant": false,
+            "p_value": 0.07550476210309086,
+            "observed_effect": -0.005905169787341458
+        },
+        "continuous_metric": {
+            "metric_name": "revenue",
+            "is_significant": false,
+            "p_value": 0.4766106213044483,
+            "observed_effect": 0.96948185748127
+        }
+    },
+    "srm_check_passed": false,
+    "recommendation": "iterate",
+    "justification": "Decision based on statistical significance of conversion and revenue metrics."
+}

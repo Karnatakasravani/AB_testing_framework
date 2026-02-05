@@ -1,0 +1,8 @@
+{
+    "metric_name": "converted",
+    "alpha": 0.05,
+    "power": 0.8,
+    "baseline_conversion_rate": 0.1,
+    "minimum_detectable_effect": 0.02,
+    "required_sample_size_per_group": 3531
+}
